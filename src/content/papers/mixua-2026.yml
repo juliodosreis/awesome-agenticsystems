@@ -1,0 +1,22 @@
+id: mixua-2026
+title: "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction"
+authors: ["Yunzhe Wang", "Mesut Erhan Unal", "Sheng Zhang", "Shabnam Ghadar", "Peng Tang"]
+year: 2026
+arxiv: "2611.10439"
+links:
+  paper: https://arxiv.org/abs/2611.10439
+
+area: memory
+topics: [memory-consolidation, experience-learning]
+about: [memory, learning]
+scale: [multi-agent]
+type: [method, benchmark]
+infra: []
+domain: [general]
+
+status: read
+tldr: "Distills independent user-agent trajectories into lessons and assigns each one to a scope (user-agent pair, user, agent or global) by whom it benefits and what it may disclose."
+notes: "Introduces CrossLearnBench, which pairs established agent tasks with user preferences and privacy probes. Scoped memory is compared with no memory and with a single global memory."
+relates_to: []
+evaluated_on: []
+added: 2027-01-01

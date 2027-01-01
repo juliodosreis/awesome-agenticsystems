@@ -1,0 +1,24 @@
+id: personaevolve-2025
+title: "Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations"
+authors: ["Yunzhe Wang", "Gale M. Lucas", "Burcin Becerik-Gerber", "Volkan Ustun"]
+year: 2025
+venue: "EMNLP 2025"
+arxiv: "2509.16457"
+links:
+  paper: https://arxiv.org/abs/2509.16457
+  code: https://github.com/HATS-ICT/PersonaEvolve
+
+area: learning-evolution
+topics: [persona, alignment]
+about: [learning]
+scale: [multi-agent]
+type: [method]
+infra: []
+domain: [general]
+
+status: read
+tldr: "An LLM-based optimizer that iteratively rewrites agent personas so the collective behavior of a simulated crowd matches expert expectations, tested in an active shooter simulation."
+notes: "Frames alignment as matching behavior distributions, grounded in Lewin's behavior equation. The refined personas transfer to related scenarios."
+relates_to: []
+evaluated_on: []
+added: 2027-01-01
